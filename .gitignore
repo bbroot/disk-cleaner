@@ -1,0 +1,4 @@
+dist/
+*.tar.gz
+disk-cleaner
+disk-cleaner-mcp
